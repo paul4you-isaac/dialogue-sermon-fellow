@@ -13,7 +13,7 @@ Codex에서 이 저장소를 프로젝트로 열고 `$sermon-interview`를 선�
 
 ### 다른 프로젝트에서 플러그인으로 사용
 
-이 비공개 저장소를 읽을 수 있는 GitHub 계정으로 인증한 뒤 마켓플레이스를 추가합니다.
+이 공개 저장소를 마켓플레이스로 추가합니다. 저장소를 받는 데 GitHub 로그인이 필요하지 않습니다.
 
 ```sh
 codex plugin marketplace add paul4you-isaac/dialogue-sermon-fellow
