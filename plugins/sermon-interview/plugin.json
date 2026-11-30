@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sermon-interview",
+  "version": "0.1.0",
+  "description": "성경 본문 관찰부터 주일 설교 원고까지 함께 준비하는 한국어 딥 인터뷰"
+}

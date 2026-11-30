@@ -1,0 +1,20 @@
+{
+  "name": "sermon-interview-marketplace",
+  "interface": {
+    "displayName": "대화로 준비하는 설교"
+  },
+  "plugins": [
+    {
+      "name": "sermon-interview",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sermon-interview"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
